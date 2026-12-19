@@ -1,0 +1,124 @@
+.page-title{
+    width:100%;
+    padding:52px 84px 12px;
+    box-sizing:border-box;
+
+}
+
+.page-title h1{
+    margin:0;
+    color:#181818;
+    font-family:"FF DIN","Roboto Condensed",Arial,sans-serif;
+    font-size:40px;
+    font-weight:700;
+    line-height:1;
+    letter-spacing:0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.login-container{
+    width:520px;
+    margin:50px auto;
+}
+
+.login-container h2{
+    text-align:center;
+    font-size:18px;
+    font-weight:700;
+    padding-bottom:12px;
+    border-bottom:2px solid #222;
+    margin-bottom:35px;
+}
+
+.login-container label{
+    display:block;
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:10px;
+    letter-spacing:0.5px;
+}
+
+.login-container label span{
+    color:red;
+}
+
+.phone-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #bfc6cf;
+    height:46px;
+    margin-bottom:25px;
+}
+
+.phone-box span{
+    width:60px;
+    text-align:center;
+    font-size:18px;
+}
+
+.phone-box input{
+    flex:1;
+    height:100%;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:0 10px;
+}
+
+button{
+    width:100%;
+    height:42px;
+    border:none;
+    background:#c4c8cf;
+    color:#22334b;
+    font-size:22px;
+    font-weight:700;
+    cursor:pointer;
+    margin-bottom:28px;
+}
+
+button:hover{
+    background:#b6bbc3;
+}
+
+.login-container p{
+    text-align:center;
+    font-size:15px;
+    color:#222;
+    line-height:22px;
+}
+/* Tablet */
+@media (max-width:768px){
+
+    .page-title{
+        padding:24px 20px 18px;
+    }
+
+    .page-title h1{
+        font-size:38px;
+    }
+}
+
+/* Mobile */
+@media (max-width:480px){
+
+    .page-title{
+        padding:20px 16px 16px;
+    }
+
+    .page-title h1{
+        font-size:30px;
+    }
+}
+
+
