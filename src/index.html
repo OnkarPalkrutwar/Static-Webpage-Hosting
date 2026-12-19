@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UrbanCart — Modern Ecommerce Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="UrbanCart Home">
+        <span class="brand-mark">UC</span>
+        <span class="brand-name">UrbanCart</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#features">Why Us</a></li>
+          <li><a href="#newsletter">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cartButton" type="button" aria-label="Shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">New Season Collection 2026</span>
+          <h1>Everyday Essentials Designed for Modern Living</h1>
+          <p>
+            Discover curated tech, apparel, and lifestyle gear crafted for comfort,
+            durability, and effortless style. Free express shipping on orders over $75.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Shop Featured</a>
+            <a href="#categories" class="btn btn-secondary">Browse Categories</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>50k+</strong>
+              <span>Happy Customers</span>
+            </div>
+            <div>
+              <strong>4.9/5</strong>
+              <span>Average Rating</span>
+            </div>
+            <div>
+              <strong>24h</strong>
+              <span>Fast Dispatch</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="showcase-card">
+            <div class="showcase-tag">Trending Now</div>
+            <div class="showcase-art">
+              <svg viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="20" width="200" height="140" rx="18" fill="rgba(255,255,255,0.14)" />
+                <circle cx="120" cy="86" r="42" fill="#FBBF24" />
+                <path d="M96 86c0-13.255 10.745-24 24-24s24 10.745 24 24" stroke="#111827" stroke-width="6" stroke-linecap="round" />
+                <rect x="82" y="84" width="16" height="28" rx="8" fill="#111827" />
+                <rect x="142" y="84" width="16" height="28" rx="8" fill="#111827" />
+              </svg>
+            </div>
+            <div class="showcase-meta">
+              <div>
+                <h3>Studio ANC Headphones</h3>
+                <p>40h Battery &bull; Spatial Audio</p>
+              </div>
+              <span class="showcase-price">$149</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by Category</h2>
+          <p>Explore our most popular departments tailored to your daily routine.</p>
+        </div>
+        <div class="category-grid">
+          <article class="category-card">
+            <div class="category-icon">🎧</div>
+            <h3>Audio &amp; Tech</h3>
+            <p>Wireless headphones, speakers, and smart accessories.</p>
+          </article>
+          <article class="category-card">
+            <div class="category-icon">👕</div>
+            <h3>Apparel</h3>
+            <p>Breathable basics, outerwear, and everyday staples.</p>
+          </article>
+          <article class="category-card">
+            <div class="category-icon">👟</div>
+            <h3>Footwear</h3>
+            <p>Lightweight runners and minimalist street sneakers.</p>
+          </article>
+          <article class="category-card">
+            <div class="category-icon">🎒</div>
+            <h3>Carry &amp; Travel</h3>
+            <p>Weatherproof backpacks, sleeves, and travel organizers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="products">
+      <div class="container">
+        <div class="section-head products-head">
+          <div>
+            <h2>Featured Products</h2>
+            <p>Handpicked bestsellers ready to ship today.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter products by category">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="tech" type="button">Tech</button>
+            <button class="filter-btn" data-filter="apparel" type="button">Apparel</button>
+            <button class="filter-btn" data-filter="carry" type="button">Carry</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="tech">
+            <div class="product-thumb thumb-indigo">
+              <span class="badge">Bestseller</span>
+              <span>🎧</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Audio &amp; Tech</span>
+              <h3>Studio ANC Headphones</h3>
+              <p class="product-desc">Active noise cancellation with plush memory foam cushions.</p>
+              <div class="product-footer">
+                <span class="price">$149.00</span>
+                <button class="btn btn-sm add-to-cart" type="button" data-product="Studio ANC Headphones">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="apparel">
+            <div class="product-thumb thumb-emerald">
+              <span class="badge">New</span>
+              <span>🧥</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Apparel</span>
+              <h3>All-Weather Shell Jacket</h3>
+              <p class="product-desc">Windproof, breathable 3-layer fabric for city commutes.</p>
+              <div class="product-footer">
+                <span class="price">$118.00</span>
+                <button class="btn btn-sm add-to-cart" type="button" data-product="All-Weather Shell Jacket">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="carry">
+            <div class="product-thumb thumb-amber">
+              <span>🎒</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Carry &amp; Travel</span>
+              <h3>Metro 22L Daypack</h3>
+              <p class="product-desc">Padded 16-inch laptop sleeve and hidden passport pocket.</p>
+              <div class="product-footer">
+                <span class="price">$89.00</span>
+                <button class="btn btn-sm add-to-cart" type="button" data-product="Metro 22L Daypack">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tech">
+            <div class="product-thumb thumb-sky">
+              <span class="badge">Save 15%</span>
+              <span>⌚</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Audio &amp; Tech</span>
+              <h3>Pulse Fitness Watch</h3>
+              <p class="product-desc">AMOLED display, GPS tracking, and 10-day battery life.</p>
+              <div class="product-footer">
+                <span class="price">$129.00</span>
+                <button class="btn btn-sm add-to-cart" type="button" data-product="Pulse Fitness Watch">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="apparel">
+            <div class="product-thumb thumb-rose">
+              <span>👟</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Apparel</span>
+              <h3>CloudStride Sneakers</h3>
+              <p class="product-desc">Responsive foam midsole with knit breathable upper.</p>
+              <div class="product-footer">
+                <span class="price">$95.00</span>
+                <button class="btn btn-sm add-to-cart" type="button" data-product="CloudStride Sneakers">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="carry">
+            <div class="product-thumb thumb-slate">
+              <span>🧳</span>
+            </div>
+            <div class="product-body">
+              <span class="product-cat">Carry &amp; Travel</span>
+              <h3>Hardside Cabin Spinner</h3>
+              <p class="product-desc">Polycarbonate shell with silent 360-degree wheels.</p>
+              <div class="product-footer">
+                <span class="price">$179.00</span>
+                <button class="btn btn-sm add-to-cart" type="button" data-product="Hardside Cabin Spinner">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item">
+            <h3>Free Express Shipping</h3>
+            <p>Complimentary delivery on all orders above $75 worldwide.</p>
+          </div>
+          <div class="feature-item">
+            <h3>30-Day Easy Returns</h3>
+            <p>Try it at home. Return or exchange hassle-free within 30 days.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Secure Checkout</h3>
+            <p>256-bit encrypted payments with all major cards and wallets.</p>
+          </div>
+          <div class="feature-item">
+            <h3>24/7 Customer Care</h3>
+            <p>Real human support whenever you have questions about your order.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter-section" id="newsletter">
+      <div class="container newsletter-box">
+        <div>
+          <h2>Get 10% Off Your First Order</h2>
+          <p>Join our mailing list for early access to drops and exclusive member deals.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <label for="emailInput" class="sr-only">Email address</label>
+          <input id="emailInput" type="email" placeholder="Enter your email" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="form-status" id="newsletterStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="brand footer-brand">
+          <span class="brand-mark">UC</span>
+          <span class="brand-name">UrbanCart</span>
+        </a>
+        <p class="footer-copy">Thoughtfully designed everyday goods for work, travel, and home.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#products">Featured</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#features">Shipping Info</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#top">About Us</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+          <li><a href="#features">Support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 UrbanCart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
